@@ -9,6 +9,8 @@ import struct
 import tarfile
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 SPK = ROOT / "spk"
 
